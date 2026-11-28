@@ -44,6 +44,13 @@
       transition: background .25s, box-shadow .25s; -webkit-tap-highlight-color: transparent;
     }
     @media (hover: hover) { .ticket-buy:hover { background: rgba(242, 184, 203, 0.14); box-shadow: 0 0 14px rgba(242, 184, 203, 0.45); } }
+    .booth-list {
+      display: inline-block; margin-left: 14px; padding: 1px 12px;
+      border: 1px solid var(--sakura); border-radius: 999px;
+      font-size: 0.8rem; letter-spacing: 0.05em; color: var(--sakura); vertical-align: 2px;
+      transition: background .25s;
+    }
+    @media (hover: hover) { .booth-list:hover { background: rgba(242, 184, 203, 0.14); } }
     .booth-no { font-family: var(--font-title); font-weight: 600; font-size: 1.15em; color: var(--sakura); letter-spacing: 0.1em; }
     .ticket-note {
       list-style: none;
@@ -299,7 +306,7 @@
             <dt>日時</dt><dd>2026年12月26日（土）12:00〜17:00</dd>
             <dt>会場</dt><dd>マイドームおおさか 3階 展示ホールE・F（大阪・堺筋本町）<br><a href="https://www.mydome.jp/organizer/access/" target="_blank" rel="noopener">会場へのアクセス</a></dd>
             <!-- ブース番号が決まったら「決まり次第お知らせします」を書き換えてください -->
-            <dt>ブース</dt><dd><b class="booth-no">B-3</b></dd>
+            <dt>ブース</dt><dd><b class="booth-no">B-3</b><a class="booth-list" href="https://gamedungeon.jp/events/osaka2/exhibit_informations" target="_blank" rel="noopener">出展団体一覧を見る</a></dd>
             <dt>チケット</dt><dd><b class="ticket-on">販売中</b>
               <ul class="ticket-list">
                 <li>一般チケット（前売券）：1,000円（税込）</li>
