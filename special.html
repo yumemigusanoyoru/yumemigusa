@@ -33,6 +33,18 @@
       margin: 16px 0 24px;
     }
     .event-info dt { color: var(--gold); font-family: var(--font-title); }
+    .ticket-on { font-weight: 500; color: var(--sakura); letter-spacing: 0.1em; }
+    .ticket-list { list-style: none; margin: 6px 0 0; padding: 0; line-height: 1.9; }
+    .ticket-sub { font-size: 0.85rem; color: var(--text-sub); }
+    .ticket-note li, .ticket-list li { word-break: auto-phrase; }
+    .ticket-buy {
+      display: inline-block; margin-top: 12px; padding: 6px 20px;
+      border: 1px solid var(--sakura); border-radius: 999px;
+      color: var(--sakura); font-family: var(--font-title); font-size: 0.9rem; letter-spacing: 0.1em;
+      transition: background .25s, box-shadow .25s; -webkit-tap-highlight-color: transparent;
+    }
+    @media (hover: hover) { .ticket-buy:hover { background: rgba(242, 184, 203, 0.14); box-shadow: 0 0 14px rgba(242, 184, 203, 0.45); } }
+    .booth-no { font-family: var(--font-title); font-weight: 600; font-size: 1.15em; color: var(--sakura); letter-spacing: 0.1em; }
     .ticket-note {
       list-style: none;
       margin: 6px 0 0;
@@ -287,13 +299,19 @@
             <dt>日時</dt><dd>2026年12月26日（土）12:00〜17:00</dd>
             <dt>会場</dt><dd>マイドームおおさか 3階 展示ホールE・F（大阪・堺筋本町）<br><a href="https://www.mydome.jp/organizer/access/" target="_blank" rel="noopener">会場へのアクセス</a></dd>
             <!-- ブース番号が決まったら「決まり次第お知らせします」を書き換えてください -->
-            <dt>ブース</dt><dd>決まり次第お知らせします</dd>
-            <dt>前売り券</dt><dd>2026年11月下旬 販売開始（予定）</dd>
-            <dt>料金</dt><dd>一般チケット：1,000円（税込）<br>ビジネスチケット：2,000円（税込）
-              <ul class="ticket-note">
-                <li>※18歳以下は終日無料、小学生以下は保護者同伴が必須</li>
-                <li>※16:00以降の入場は無料</li>
+            <dt>ブース</dt><dd><b class="booth-no">B-3</b></dd>
+            <dt>チケット</dt><dd><b class="ticket-on">販売中</b>
+              <ul class="ticket-list">
+                <li>一般チケット（前売券）：1,000円（税込）</li>
+                <li>ビジネスチケット：2,000円（税込）<br><span class="ticket-sub">出展団体との商談・情報収集など、ビジネス目的で来場される方向け</span></li>
               </ul>
+              <ul class="ticket-note">
+                <li>※18歳以下は終日無料（チケット不要）。年齢確認のため、学生証など生年月日がわかるものをお持ちください</li>
+                <li>※小学生以下のお子さまは保護者の同伴が必須です</li>
+                <li>※16:00以降の入場は無料です（混雑状況により入場を制限する場合があります）</li>
+                <li>※一般前売券が定数に達した場合、当日券の販売はありません</li>
+              </ul>
+              <a class="ticket-buy" href="https://eventory.cc/event/osakagamedungeon2-ticket" target="_blank" rel="noopener">チケットを購入する</a>
             </dd>
           </dl>
           <ul class="event-list">
