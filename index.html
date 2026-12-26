@@ -121,41 +121,26 @@
       </div>
     </section>
 
-    <!-- ===== イベントカウントダウン ===== -->
+    <!-- ===== 大阪ゲームダンジョン2 ご来場のお礼 ===== -->
     <div class="container">
       <!-- ===== 大阪ゲームダンジョン2 カウントダウン（ここから） =====
            index.html の、表示したい場所にこのブロックをまるごと貼り付けてください。
            ブース番号が決まったら、下の script 部分にある GD.booth に書き込むと表示されます。 -->
-      <section class="gd-count fade-in" id="gd-count" aria-label="大阪ゲームダンジョン2までのカウントダウン">
+      <section class="gd-count fade-in" id="gd-count" aria-label="大阪ゲームダンジョン2 ご来場のお礼">
         <i class="gd-gem gd-gem-t"></i><i class="gd-gem gd-gem-b"></i>
-        <p class="gd-eyebrow">EVENT COUNTDOWN</p>
-        <h2 class="gd-title" id="gd-title">大阪ゲームダンジョン2 出展まで</h2>
+        <p class="gd-eyebrow">THANK YOU</p>
+        <h2 class="gd-title">大阪ゲームダンジョン2</h2>
+        <p class="gd-message">ご来場ありがとうございました！</p>
 
-        <div class="gd-timer" id="gd-timer">
-          <p class="gd-days"><span class="gd-label">あと</span><span class="gd-num" id="gd-d">--</span><span class="gd-label">日</span></p>
-        </div>
-        <p class="gd-message" id="gd-message" hidden></p>
-
-        <dl class="gd-info">
-          <dt>日時</dt><dd>2026年12月26日（土）12:00〜17:00</dd>
-          <dt>会場</dt><dd>マイドームおおさか 3階 展示ホールE・F</dd>
-          <dt>ブース</dt><dd><span id="gd-booth">決まり次第お知らせします</span><a class="gd-exlist" href="https://gamedungeon.jp/events/osaka2/exhibit_informations" target="_blank" rel="noopener">出展団体一覧</a></dd>
-        </dl>
-        <p class="gd-gift">試遊してくださった方には<b>描き下ろしミニキャラシール</b>、<br class="gd-br">その場でウィッシュリストに登録してくださった方には<b>アクリルキーホルダー</b>をプレゼント！</p>
-        <p class="gd-gift gd-gift-sub">すでにウィッシュリストに登録していただいている方は、その画面を見せていただければ<b>アクリルキーホルダー</b>をプレゼントいたします。</p>
-
-        <div class="gd-btns">
-          <div class="gd-btn-wrap">
-            <a class="gd-btn" href="https://tokyogamedungeon.com/" target="_blank" rel="noopener">イベントの詳細を見る</a>
-            <small class="gd-note">ゲームダンジョンの公式サイトに飛びます</small>
-          </div>
-          <a class="gd-btn gd-btn-sub" href="https://store.steampowered.com/app/4115570/" target="_blank" rel="noopener">Steamでウィッシュリスト登録</a>
-        </div>
-
-        <!-- BOOTHで試遊版を配布（URLは下の script の GD.shop に入れると、自動でボタンが押せるようになります） -->
-        <div class="gd-dl" id="gd-dl">
-          <p class="gd-dl-label" id="gd-dl-label">イベント当日、BOOTHで試遊版を配布します</p>
-          <span class="gd-dl-btn is-soon" id="gd-dl-btn" aria-disabled="true">BOOTHで試遊版を見る<span class="gd-dl-soon">準備中</span></span>
+        <div class="gd-dl">
+          <p class="gd-thanks-lead">会場で遊んでいただいた試遊版を、<b>BOOTHで無料配布</b>しています。<br class="gd-br">来られなかった方も、ぜひ遊んでみてください。</p>
+          <ul class="gd-spec">
+            <li>5人の攻略キャラクターとの短い会話イベント（1人あたり7〜10分ほど）</li>
+            <li>対応OS：Windows 10／11</li>
+            <li>遊べる言語は日本語のみ／ボイスはまだ入っていません</li>
+            <li>遊ぶ前に、同梱の「はじめにお読みください」をご確認ください</li>
+          </ul>
+          <a class="gd-dl-btn" href="https://haneironokioku.booth.pm/items/9458169" target="_blank" rel="noopener">BOOTHで試遊版をダウンロード</a>
         </div>
       </section>
 
@@ -251,6 +236,9 @@
           padding: 0 9px; border: 1px solid var(--gd-sakura); border-radius: 999px;
           font-family: var(--font-body, sans-serif); font-size: 11px; line-height: 1.7; letter-spacing: 0.05em;
         }
+        .gd-thanks-lead { margin: 0 auto 14px; font-size: 14px; line-height: 1.9; word-break: auto-phrase; }
+        .gd-thanks-lead b { color: var(--gd-sakura); font-weight: 500; }
+        .gd-spec { list-style: none; margin: 0 auto 20px; padding: 0; font-size: 12px; color: var(--gd-soft); line-height: 1.9; word-break: auto-phrase; }
         .gd-br { display: none; }
         @media (max-width: 520px) {
           .gd-count { margin: 40px auto; padding: 38px 18px 32px; }
@@ -260,68 +248,7 @@
         }
       </style>
 
-      <script>
-      (function () {
-        /* ===== 設定（ここだけ書き換えればOK） ===== */
-        const GD = {
-          start: "2026-12-26T12:00:00+09:00",  // 開場（日本時間）
-          end:   "2026-12-26T17:00:00+09:00",  // 終了（日本時間）
-          booth: "B-3",                           // ブース番号が決まったら "E-12" のように入れる
-          shop:  "https://haneironokioku.booth.pm/items/9458169"                            // 試遊版のBOOTHページができたら、そのURLを入れる（例 "https://○○.booth.pm/items/1234567"）
-        };
-        /* ========================================= */
 
-        const $ = id => document.getElementById(id);
-        const start = Date.parse(GD.start), end = Date.parse(GD.end);
-        if (GD.booth) $("gd-booth").textContent = GD.booth;
-
-        // BOOTHのURLが入っていたら、「準備中」のボタンを本物のリンクに変える
-        if (GD.shop) {
-          const soon = $("gd-dl-btn");
-          const link = document.createElement("a");
-          link.className = "gd-dl-btn";
-          link.id = "gd-dl-btn";
-          link.href = GD.shop;
-          link.target = "_blank";
-          link.rel = "noopener";
-          link.textContent = "BOOTHで試遊版を見る";
-          soon.replaceWith(link);
-        }
-
-        function showMessage(title, msg) {
-          $("gd-title").textContent = title;
-          $("gd-timer").hidden = true;
-          const m = $("gd-message"); m.textContent = msg; m.hidden = false;
-        }
-
-        function tick() {
-          const now = Date.now();
-          if (now >= end) {
-            $("gd-dl-label").textContent = "BOOTHで試遊版を配布しています";
-            showMessage("大阪ゲームダンジョン2", "ご来場ありがとうございました！");
-            return false;
-          }
-          if (now >= start) $("gd-dl-label").textContent = "BOOTHで試遊版を配布しています";
-          if (now >= start) {
-            showMessage("大阪ゲームダンジョン2", "ただいま開催中！ ブースでお待ちしています");
-            return true;
-          }
-          // 日本時間の「日付」で何日後かを数える（12月25日なら「あと1日」）
-          const dayJST = t => Math.floor((t + 9 * 3600e3) / 86400e3);
-          const d = dayJST(start) - dayJST(now);
-          if (d <= 0) {  // 当日（0時〜開場前）
-            showMessage("大阪ゲームダンジョン2", "本日開催！ 12:00に開場します");
-            return true;
-          }
-          $("gd-d").textContent = d;
-          return true;
-        }
-
-        if (tick()) {
-          const timer = setInterval(() => { if (!tick()) clearInterval(timer); }, 60000);
-        }
-      })();
-      </script>
       <!-- ===== 大阪ゲームダンジョン2 カウントダウン（ここまで） ===== -->
     </div>
 
